@@ -1,0 +1,11 @@
+year,scenario,quality,intervals
+2024,seasonal_median,inverted,33210
+2024,seasonal_median,seasonal_median,1847
+2024,seasonal_median,short_interpolation,79
+2024,zero,inverted,33210
+2024,zero,zero_assumption,1926
+2025,seasonal_median,inverted,34484
+2025,seasonal_median,seasonal_median,421
+2025,seasonal_median,short_interpolation,135
+2025,zero,inverted,34484
+2025,zero,zero_assumption,556
